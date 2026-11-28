@@ -1,0 +1,9 @@
+# Factual notes for the 27 November 2026 edition
+
+Write the graphic from these verified facts in fresh language. The day is Friday, 27 November 2026. Keep predictions clearly labelled as warnings and dated events as reports.
+
+- A Pacific election. New Zealand's Electoral Commission declared its official election results on 27 November. National finished with 40 seats, Labour with 36, and the Opportunity Party entered Parliament with seven. Neither of the main political blocs had a majority. Sources: [Electoral Commission](https://elections.nz/media-and-news/2026/2026-general-election-official-results), [Associated Press](https://apnews.com/article/a19a838d8256a0762703ff0572aca3e6).
+- The law in Canada. Canada's Supreme Court left most of Quebec's Bill 21 intact. It made an exception where the secularism law applies to members of Quebec's National Assembly. Source: [Supreme Court of Canada](https://www.scc-csc.ca/judgments-jugements/cb/2026/41231/).
+- Storm recovery in the United States. The eastern United States was restoring power and clearing storm damage after Thanksgiving. The Macy's parade was postponed. Source: [Associated Press reporting on 27 November](https://apnews.com/article/bbf9dad3076a69b9bd18b7c0c80490ad).
+- Food insecurity. The UN briefing reported an FAO and WFP warning that El Niño added Southern Africa and the Central American Dry Corridor to hunger hotspots, with conditions expected to worsen from December 2026 to May 2027. Source: [UN daily briefing](https://www.un.org/sg/fr/node/401528).
+- Child protection. The UN marked the first International Day for the Elimination of Child, Early and Forced Marriage on 27 November and held a Geneva panel about free education. Sources: [UN daily briefing](https://www.un.org/sg/fr/node/401528), [UN events calendar](https://indico.un.org/category/0/overview?date=2026-11-27&detail=event&period=day).
